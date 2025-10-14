@@ -23,4 +23,4 @@ public class ColorPackage {
   }
   
 }
-/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.diagramtype.generic.computer.color,TpgcOGdi+Fx++CPM2jPFLVZv/nI=] */
+/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.diagramtype.generic.computer.color,1d1ZLDJeXVPhAUlXBJiTV8DG1uY=] */

@@ -23,4 +23,4 @@ public class ComputerPackage {
   }
   
 }
-/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.diagramtype.specific.computer,WJUa/snfPUc1kovnveTRBF8S5ak=] */
+/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.diagramtype.specific.computer,uuWE/gRbNOKGFaw+wFaTVEOsjIA=] */
