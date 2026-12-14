@@ -24,6 +24,10 @@ public class Table extends DynamicResource implements ITable {
     super(ITable.TYPE_ID);
   }
   
+  public Table(ch.actifsource.core.Resource resource) {
+    super(resource, ITable.TYPE_ID);
+  }
+  
   public Table(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ITable.TYPE_ID);
   }
@@ -103,4 +107,4 @@ public class Table extends DynamicResource implements ITable {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,b6599f4e-990e-11ea-8568-8df113ebd62f,OlIclRJtjmjcKX1dhapQ/YbirPs=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,b6599f4e-990e-11ea-8568-8df113ebd62f,e3X/pZ4Cmk6nX8DBHtzy49/gV/M=] */

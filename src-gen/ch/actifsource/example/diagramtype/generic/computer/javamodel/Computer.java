@@ -24,6 +24,10 @@ public class Computer extends DynamicResource implements IComputer {
     super(IComputer.TYPE_ID);
   }
   
+  public Computer(ch.actifsource.core.Resource resource) {
+    super(resource, IComputer.TYPE_ID);
+  }
+  
   public Computer(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IComputer.TYPE_ID);
   }
@@ -78,4 +82,4 @@ public class Computer extends DynamicResource implements IComputer {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,54497a69-990c-11ea-8568-8df113ebd62f,vlANtHlTBU5fVgtrPdjTObhZo4E=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,54497a69-990c-11ea-8568-8df113ebd62f,0pwel2SDAg3qICTpi5gwalsKl1M=] */

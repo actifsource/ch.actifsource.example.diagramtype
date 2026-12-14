@@ -24,6 +24,10 @@ public class InPort extends DynamicResource implements IInPort {
     super(IInPort.TYPE_ID);
   }
   
+  public InPort(ch.actifsource.core.Resource resource) {
+    super(resource, IInPort.TYPE_ID);
+  }
+  
   public InPort(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IInPort.TYPE_ID);
   }
@@ -61,4 +65,4 @@ public class InPort extends DynamicResource implements IInPort {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,f080ed00-9de7-11ec-b801-9d902c96d825,YlWVGeujBRUflB7Khj6es4c00ek=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,f080ed00-9de7-11ec-b801-9d902c96d825,ekOlPPgxhvZR/scuqVeXLaXqy90=] */

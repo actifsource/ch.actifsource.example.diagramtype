@@ -24,6 +24,10 @@ public class Config extends DynamicResource implements IConfig {
     super(IConfig.TYPE_ID);
   }
   
+  public Config(ch.actifsource.core.Resource resource) {
+    super(resource, IConfig.TYPE_ID);
+  }
+  
   public Config(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IConfig.TYPE_ID);
   }
@@ -81,4 +85,4 @@ public class Config extends DynamicResource implements IConfig {
   }
 
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,78ca4308-793d-11ec-a0fd-55fdfbe7b456,gGkbabgaMO5Uafk/0y1/RU7uJMo=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,78ca4308-793d-11ec-a0fd-55fdfbe7b456,HyWkUUcs41l1MznNxHxke8JjhzA=] */

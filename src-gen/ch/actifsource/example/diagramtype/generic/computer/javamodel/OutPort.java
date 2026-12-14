@@ -24,6 +24,10 @@ public class OutPort extends DynamicResource implements IOutPort {
     super(IOutPort.TYPE_ID);
   }
   
+  public OutPort(ch.actifsource.core.Resource resource) {
+    super(resource, IOutPort.TYPE_ID);
+  }
+  
   public OutPort(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IOutPort.TYPE_ID);
   }
@@ -78,4 +82,4 @@ public class OutPort extends DynamicResource implements IOutPort {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,fecaea6d-9de7-11ec-b801-9d902c96d825,0iVKxrmxSqqTFgYY/TjHIXl+qF4=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,fecaea6d-9de7-11ec-b801-9d902c96d825,01O3aNyGFidcMGmwRhlQ4n3dLqM=] */

@@ -24,6 +24,10 @@ public class System extends DynamicResource implements ISystem {
     super(ISystem.TYPE_ID);
   }
   
+  public System(ch.actifsource.core.Resource resource) {
+    super(resource, ISystem.TYPE_ID);
+  }
+  
   public System(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ISystem.TYPE_ID);
   }
@@ -168,4 +172,4 @@ public class System extends DynamicResource implements ISystem {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,544bef1f-990c-11ea-8568-8df113ebd62f,ZBTdeZeSGLI9lgLc1sxETPHg5NE=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,544bef1f-990c-11ea-8568-8df113ebd62f,EVREal4cLNkefOVY21I2BIIeE0g=] */

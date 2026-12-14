@@ -24,6 +24,10 @@ public class Switch extends DynamicResource implements ISwitch {
     super(ISwitch.TYPE_ID);
   }
   
+  public Switch(ch.actifsource.core.Resource resource) {
+    super(resource, ISwitch.TYPE_ID);
+  }
+  
   public Switch(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, ISwitch.TYPE_ID);
   }
@@ -108,4 +112,4 @@ public class Switch extends DynamicResource implements ISwitch {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,544bef33-990c-11ea-8568-8df113ebd62f,Z7bKuF4ZU1UphGHChvefU3LcZ2A=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,544bef33-990c-11ea-8568-8df113ebd62f,zwCI463njiNasZDS/cNR7wfs8Ss=] */

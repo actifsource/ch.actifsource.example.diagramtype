@@ -24,6 +24,10 @@ public class Internet extends DynamicResource implements IInternet {
     super(IInternet.TYPE_ID);
   }
   
+  public Internet(ch.actifsource.core.Resource resource) {
+    super(resource, IInternet.TYPE_ID);
+  }
+  
   public Internet(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IInternet.TYPE_ID);
   }
@@ -93,4 +97,4 @@ public class Internet extends DynamicResource implements IInternet {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,544bee3b-990c-11ea-8568-8df113ebd62f,74JBQXWFk77qgY4AMc5dOLak9pE=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,544bee3b-990c-11ea-8568-8df113ebd62f,+zFKr8uEuEnrBUpB9Jq0UZlGq3A=] */

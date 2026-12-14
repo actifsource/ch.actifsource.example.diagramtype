@@ -24,6 +24,10 @@ public class Component extends DynamicResource implements IComponent {
     super(IComponent.TYPE_ID);
   }
   
+  public Component(ch.actifsource.core.Resource resource) {
+    super(resource, IComponent.TYPE_ID);
+  }
+  
   public Component(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IComponent.TYPE_ID);
   }
@@ -93,4 +97,4 @@ public class Component extends DynamicResource implements IComponent {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,4459d714-9de6-11ec-b801-9d902c96d825,wAXYqNkyWWuPe5X4T/6UCxERTes=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,4459d714-9de6-11ec-b801-9d902c96d825,zvpsKP/merAmCvTl9riLTI25LyI=] */
